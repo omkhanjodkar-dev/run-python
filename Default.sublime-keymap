@@ -1,0 +1,6 @@
+[
+    {
+        "keys": ["keypad_enter"], 
+        "command": "run_script"
+    },
+]
